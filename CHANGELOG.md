@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/vln-devsecops/actions-msvc/compare/v1.0.3...v1.0.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Visual Studio 2026 in the vsversion input ([#32](https://github.com/vln-devsecops/actions-msvc/issues/32)) ([107999e](https://github.com/vln-devsecops/actions-msvc/commit/107999e83d0bf171a7054dda3778c5b692b9abe9))
+
 ## [1.0.3](https://github.com/vln-devsecops/actions-msvc/compare/v1.0.2...v1.0.3) (2026-08-26)
 
 
